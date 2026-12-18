@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="26" viewBox="0 0 156 26" fill="#69b9ff">
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      @keyframes twinkle { 0%,100% { opacity:.45 } 50% { opacity:1 } }
+      .star { animation:twinkle 3s ease-in-out infinite }
+      .dust { animation:twinkle 3s ease-in-out -1.5s infinite }
+    }
+  </style>
+  <path d="M80 3a10 10 0 1 0 8 13A9 9 0 0 1 80 3Z"/>
+  <path class="star" d="M85 3l1 4 4 1-4 1-1 4-1-4-4-1 4-1zM51 7l1 5 4 1-4 1-1 5-1-5-4-1 4-1zM115 7l1 5 4 1-4 1-1 5-1-5-4-1 4-1zM9 14l1 3 3 1-3 1-1 3-1-3-3-1 3-1zM145 14l1 3 3 1-3 1-1 3-1-3-3-1 3-1z"/>
+  <g class="dust" fill="#749bcb">
+    <circle cx="26" cy="10" r="1.6"/><circle cx="36" cy="19" r="1"/><circle cx="62" cy="5" r="1"/>
+    <circle cx="99" cy="16" r="1.4"/><circle cx="124" cy="21" r="1"/><circle cx="132" cy="10" r="1.6"/>
+  </g>
+</svg>

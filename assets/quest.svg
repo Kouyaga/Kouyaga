@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="254" height="34" viewBox="0 0 127 17" shape-rendering="crispEdges">
+  <title>lua's side quest</title>
+  <path fill="#3982cb" d="M2 0h123v1h1v1h1v13h-1v1h-1v1H2v-1H1v-1H0V2h1V1h1Z"/>
+  <path fill="#a0dfff" d="M2 1h123v1h1v12h-1v1H2v-1H1V2h1Z"/>
+  <path fill="#e3f7ff" d="M2 1h123v1H2zM1 2h1v12H1Z"/>
+  <path fill="#091b47" d="M7 4h2v1h4V4h2v1h1v2h1v5h-3v-1h-1v-1H9v1H8v1H5V7h1V5h1ZM22 5h2v1h-2zM23 6h1v1h-1zM23 7h1v1h-1zM23 8h1v1h-1zM23 9h1v1h-1zM23 10h1v1h-1zM22 11h3v1h-3zM26 7h1v1h-1zM30 7h1v1h-1zM26 8h1v1h-1zM30 8h1v1h-1zM26 9h1v1h-1zM30 9h1v1h-1zM26 10h1v1h-1zM30 10h1v1h-1zM27 11h4v1h-4zM33 7h3v1h-3zM36 8h1v1h-1zM33 9h4v1h-4zM32 10h1v1h-1zM36 10h1v1h-1zM33 11h4v1h-4zM39 5h1v1h-1zM39 6h1v1h-1zM38 7h1v1h-1zM43 7h4v1h-4zM42 8h1v1h-1zM43 9h3v1h-3zM46 10h1v1h-1zM42 11h4v1h-4zM53 7h4v1h-4zM52 8h1v1h-1zM53 9h3v1h-3zM56 10h1v1h-1zM52 11h4v1h-4zM59 5h1v1h-1zM58 7h2v1h-2zM59 8h1v1h-1zM59 9h1v1h-1zM59 10h1v1h-1zM58 11h3v1h-3zM66 5h1v1h-1zM66 6h1v1h-1zM63 7h4v1h-4zM62 8h1v1h-1zM66 8h1v1h-1zM62 9h1v1h-1zM66 9h1v1h-1zM62 10h1v1h-1zM66 10h1v1h-1zM63 11h4v1h-4zM69 7h3v1h-3zM68 8h1v1h-1zM72 8h1v1h-1zM68 9h5v1h-5zM68 10h1v1h-1zM69 11h4v1h-4zM79 7h4v1h-4zM78 8h1v1h-1zM82 8h1v1h-1zM78 9h1v1h-1zM82 9h1v1h-1zM79 10h4v1h-4zM82 11h1v1h-1zM82 12h1v1h-1zM84 7h1v1h-1zM88 7h1v1h-1zM84 8h1v1h-1zM88 8h1v1h-1zM84 9h1v1h-1zM88 9h1v1h-1zM84 10h1v1h-1zM88 10h1v1h-1zM85 11h4v1h-4zM91 7h3v1h-3zM90 8h1v1h-1zM94 8h1v1h-1zM90 9h5v1h-5zM90 10h1v1h-1zM91 11h4v1h-4zM97 7h4v1h-4zM96 8h1v1h-1zM97 9h3v1h-3zM100 10h1v1h-1zM96 11h4v1h-4zM103 6h1v1h-1zM102 7h4v1h-4zM103 8h1v1h-1zM103 9h1v1h-1zM103 10h1v1h-1zM104 11h2v1h-2z"/>
+  <path fill="#daf9ff" d="M8 6h1v1h1v1H9v1H8V8H7V7h1Zm5 2h1v1h-1zm1-2h1v1h-1z"/>
+  <path fill="#124887" d="M115 5h6v6h-1V7l-5 5-1-1 5-5h-4Z"/>
+</svg>

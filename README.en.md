@@ -1,23 +1,19 @@
+[← back to leo’s profile](https://github.com/Kouyaga)
+
 ![Leonardo, @Kouyaga — C#, .NET and AWS. A developer and a white cat watch the moon over a lake in pixel art.](./assets/moonrise.png)
 
-<p align="right"><a href="https://github.com/Kouyaga" lang="pt-BR">Português</a> &nbsp;·&nbsp; <strong>English</strong></p>
+## <img src="./assets/gamepad.svg" width="28" alt=""> lua’s side quest
 
-I'm **Leonardo**, a senior **C# and .NET** developer with experience in **AWS**. I completed a postgraduate program in **.NET and cloud computing**, focused on **Azure and AWS**.
-
-I like thinking about the cases where success looks like failure. The API created an order, but the connection dropped before the response arrived. **How do you retry without placing a second order?**
-
-## <img src="./assets/gamepad.svg" width="28" alt=""> Still in the game dev tutorial
-
-I started making games in **Unity** for fun. I brought C# with me, and the same question showed up on a different level.
+lua found a crystal. she also found a way to send the same pickup twice.
 
 ![Lua the cat picks up a crystal. Two messages with the same ID, 42, reach the server. The score shows a single crystal.](./assets/one-crystal.svg)
 
-Lua the cat picked up crystal **#42**. The server got the same message **twice**. How do we give her just one point?
+**one crystal, two messages. how many points does she get?**
 
 <details>
-<summary><strong>See the C# solution</strong></summary>
+<summary>see what happens in C#</summary>
 
-Each crystal has a unique ID for the round. I use that ID as the key and award a point only when `TryAdd` returns `true`.
+one point. i give every crystal a unique ID for the round and only award a point when `TryAdd` returns `true`.
 
 ```csharp
 var claims =
@@ -30,10 +26,12 @@ claims.TryAdd(42, "Leo"); // false
 Console.WriteLine(claims[42]); // Lua
 ```
 
-Lua keeps the crystal even if I try to grab it too. Replaying her pickup leaves the score unchanged. That's **idempotency**.
+lua keeps crystal #42. sending the same pickup again leaves the score alone, and i can’t sneak in and claim it either.
 
-Here, one server processes pickups in sequence. If several servers could award points, I'd enforce a unique constraint on `(round, crystal)` in the database and record the pickup and the point in the same transaction.
+that’s **idempotency**. it’s the same idea behind retrying a request without placing a second order.
+
+here, one server handles pickups one at a time. if several servers could award points, i’d enforce a unique constraint on `(round_id, crystal_id)` in the database and record the pickup and the point in one transaction.
 
 </details>
 
-[Explore my repositories →](https://github.com/Kouyaga?tab=repositories)
+[more of my code ↗](https://github.com/Kouyaga?tab=repositories)
