@@ -1,37 +1,40 @@
 [← back to leo’s profile](https://github.com/Kouyaga)
 
-![Leonardo, @Kouyaga — C#, .NET and AWS. A developer and a white cat watch the moon over a lake in pixel art.](./assets/moonrise.png)
+## <img src="./assets/gamepad.svg" width="28" alt=""> C# side quest
 
-## <img src="./assets/gamepad.svg" width="28" alt=""> lua’s side quest
+you pick up crystal #42. the server gets the message twice.
 
-lua found a crystal. she also found a way to send the same pickup twice.
+![Two pickup messages for crystal 42 reach the same server. The score is hidden.](./assets/one-crystal.svg)
 
-![Lua the cat picks up a crystal. Two messages with the same ID, 42, reach the server. The score shows a single crystal.](./assets/one-crystal.svg)
-
-**one crystal, two messages. how many points does she get?**
-
-<details>
-<summary>see what happens in C#</summary>
-
-one point. i give every crystal a unique ID for the round and only award a point when `TryAdd` returns `true`.
+**did you just find an infinite points glitch?**
 
 ```csharp
-var claims =
-    new Dictionary<int, string>();
+var seen = new HashSet<int>();
 
-claims.TryAdd(42, "Lua"); // true
-claims.TryAdd(42, "Lua"); // false
-claims.TryAdd(42, "Leo"); // false
+seen.Add(42);
+seen.Add(42);
 
-Console.WriteLine(claims[42]); // Lua
+Console.WriteLine(seen.Count);
 ```
 
-lua keeps crystal #42. sending the same pickup again leaves the score alone, and i can’t sneak in and claim it either.
+<details>
+<summary>check your score</summary>
 
-that’s **idempotency**. it’s the same idea behind retrying a request without placing a second order.
+**1 point.** nice try :p
 
-here, one server handles pickups one at a time. if several servers could award points, i’d enforce a unique constraint on `(round_id, crystal_id)` in the database and record the pickup and the point in one transaction.
+the first `Add(42)` returns `true`. the second returns `false` because the set already contains that ID. the score is the number of unique crystals you picked up this round.
+
+that’s **idempotency**. replaying the same pickup leaves the score unchanged.
 
 </details>
+
+### try it yourself
+
+save [SideQuest.cs](./SideQuest.cs) and run it with the .NET 10 SDK. try a different order or sneak in a few more copies of #42.
+
+```sh
+dotnet SideQuest.cs
+dotnet SideQuest.cs 42 7 42
+```
 
 [more of my code ↗](https://github.com/Kouyaga?tab=repositories)
