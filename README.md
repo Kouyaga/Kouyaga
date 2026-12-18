@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/stars.svg" width="129" alt=""></p>
+<p align="center"><img src="./assets/moonrise.png" width="100%" alt="Leonardo (Kouyaga) · C# / .NET / AWS — a developer and a white cat by a moonlit lake"></p>
 
 <img src="./assets/lua.png" align="right" width="42%" alt="A white kitten at a laptop by a moonlit window">
 
