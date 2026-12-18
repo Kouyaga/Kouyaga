@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1344" height="216" viewBox="0 0 448 72" role="img" aria-labelledby="title">
+  <title id="title">One crystal, two deliveries of event 42, one point</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#020611"/><stop offset="1" stop-color="#0a2555"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#279bff" stop-opacity=".32"/><stop offset="1" stop-color="#198fff" stop-opacity="0"/>
+    </radialGradient>
+    <g id="gem">
+      <path fill="#7addff" d="M-5-8H5V-6H7V-3H9V0H7V3H5V6H3V9H1V11H-1V9H-3V6H-5V3H-7V0H-9V-3H-7V-6H-5Z"/>
+      <path fill="#1c62e3" d="M-7 0H7L0 10Z"/>
+      <path fill="#30b1ff" d="M-4-1L0 10L4-1 0-7Z"/>
+      <path fill="#e2fcff" d="M-5-8H2L-4-1H-9Z"/>
+      <path fill="#398aee" d="M3-7L4-1H9L5-7Z"/>
+      <path fill="#fff" d="M-2-5H0V-3H2V-1H0V1H-2V-1H-4V-3H-2Z"/>
+    </g>
+    <g id="packet">
+      <path fill="#071933" stroke="#3381cf" d="M-16-9H16V-7H18V7H16V9H-16V7H-18V-7H-16Z"/>
+      <path stroke="#bde9ff" stroke-width="1.6" fill="none" d="M-11-5L-12 5M-7-5L-8 5M-14-2H-5M-14 2H-5M2 5V-5H0L-3 0V1H5M7-3V-4H8V-5H12V-4H13V-1H12V0H10V1H8V2H7V5H14"/>
+    </g>
+    <path id="star" fill="#b7efff" d="M-2 0H0V-2H1V0H3V1H1V3H0V1H-2Z"/>
+    <path id="pine" fill="#04122b" d="M0-40L-6-26H-3L-10-14H-6L-14 0H14L6-14H10L3-26H6Z"/>
+    <style>
+      @keyframes bob{0%,100%{transform:translateY(1px)}50%{transform:translateY(-3px)}}
+      @keyframes run{to{stroke-dashoffset:-32}}
+      @keyframes first{0%,10%,52%,100%{opacity:0}14%,48%{opacity:1}}
+      @keyframes second{0%,42%,84%,100%{opacity:0}46%,80%{opacity:1}}
+      @keyframes ack{0%,43%,60%,100%{opacity:.15}50%,54%{opacity:.94}}
+      @keyframes hop{0%,4%,20%,100%{transform:translate(0,0)}10%,12%{transform:translate(4px,-7px)}}
+      @keyframes spark{50%{opacity:.3}}
+      @media (prefers-reduced-motion:no-preference){
+        .gem{animation:bob 2s steps(6) infinite}
+        .cat{animation:hop 5s steps(6) infinite}
+        .flow{animation:run 2s linear infinite}
+        .first{animation:first 5s infinite}
+        .second{animation:second 5s infinite}
+        .shine{animation:ack 5s infinite}
+        .stars{animation:spark 3s infinite}
+      }
+    </style>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h448v72H0z"/>
+  <circle fill="url(#aura)" cx="76" cy="35" r="54"/>
+  <circle fill="url(#aura)" cx="367" cy="40" r="74"/>
+  <g shape-rendering="crispEdges">
+    <path fill="#174081" d="M0 40L18 53L43 42L70 64L106 53L124 63L146 58L164 70L203 61L250 68L294 57L321 62L337 58L366 65L408 52L420 57L448 32V72H0Z"/>
+    <path fill="#0a2854" d="M0 50L44 55L80 60L121 68L150 65L194 72L301 65L360 57L412 64L448 42V72H0Z"/>
+    <use xlink:href="#pine" transform="translate(9 62) scale(1.42)"/>
+    <use xlink:href="#pine" transform="translate(21 64) scale(.82)"/>
+    <use xlink:href="#pine" transform="translate(438 66) scale(1.25)"/>
+    <use xlink:href="#pine" transform="translate(423 66) scale(.8)"/>
+    <path fill="#020813" d="M0 54H92V60H81V64H76V72H0ZM315 72V67H328V58H333V55H448V72Z"/>
+    <path fill="#16569e" d="M0 54H92V60H88V57H81V60H74V58H63V61H50V56H24V58H0ZM333 55H448V58H403V61H392V57H360V60H345V59H333Z"/>
+    <path fill="#5ab9ff" d="M0 54H92V55H0ZM333 55H448V56H333Z"/>
+    <path fill="#83c6ff" d="M30 13h1v1h-1zM77 9h1v1h-1zM90 28h1v1h-1zM120 6h1v1h-1zM121 60h1v1h-1zM405 24h1v1h-1zM302 14h1v1h-1zM356 8h1v1h-1zM245 11h1v1h-1zM189 34h1v1h-1zM395 9h1v1h-1zM319 48h1v1h-1zM117 31h1v1h-1zM216 47h1v1h-1z"/>
+    <g class="stars"><use xlink:href="#star" x="54" y="17"/><use xlink:href="#star" x="340" y="15"/><use xlink:href="#star" x="254" y="55"/><use xlink:href="#star" x="414" y="12"/></g>
+    <g class="cat">
+      <path fill="#abcfff" d="M26 37H30V44H38V50H31V48H28V46H26ZM36 42H57V51H55V54H50V50H43V54H37Z"/>
+      <path fill="#fff" d="M35 42H49V38H44V28H46L50 32H55L59 28H61V42H59V44H55V51H52V54H49V49H40V54H35ZM25 34H29V39H25Z"/>
+      <path fill="#77b3fa" d="M48 43H59V45H53V49H51V52H49V49H45ZM44 31H47V34H44ZM58 31H61V34H58Z"/>
+      <path fill="#060e21" d="M50 36H52V39H50ZM58 36H60V39H58ZM54 40H56V41H54Z"/>
+      <path fill="#308aff" d="M43 43H58V46H43ZM45 44H39V41H34V38H40V41H45Z"/>
+    </g>
+    <g class="gem"><use xlink:href="#gem" x="77" y="34"/></g>
+    <g fill="none" stroke-width="1.6" stroke-dasharray="4 4">
+      <path stroke="#2e6297" d="M99 36H114V18H252V36H263M114 36V54H252"/>
+      <path stroke="#94e8ff" class="first flow" d="M99 36H114V18H252V36H263"/>
+      <path stroke="#94e8ff" class="second flow" d="M99 36H114V54H252V36H263"/>
+    </g>
+    <use xlink:href="#packet" x="182" y="18"/>
+    <use xlink:href="#packet" x="182" y="54"/>
+    <path fill="#daefff" d="M261 32H264V34H266V38H264V40H261Z"/>
+    <path fill="#113f81" stroke="#95dbff" stroke-width="2" d="M276 47V44H272V34H276V30H282V25H287V22H298V25H302V30H307V34H311V44H307V47Z"/>
+    <path fill="#e4faff" d="M285 35H288V38H291V35H294V32H297V29H300V33H297V36H294V39H291V42H288V39H285Z"/>
+    <path stroke="#4d9eea" stroke-width="1.6" stroke-dasharray="4 4" d="M317 36H344"/>
+    <path fill="#b6defe" d="M340 32H343V34H345V38H343V40H340Z"/>
+    <circle fill="url(#aura)" class="shine" cx="366" cy="36" r="24"/>
+    <use xlink:href="#gem" transform="translate(364 35) scale(1.25)"/>
+    <path fill="#8ed9ff" d="M383 32H386V35H389V32H392V35H389V38H392V41H389V38H386V41H383V38H386V35H383Z"/>
+    <path fill="#fff" d="M402 27H408V42H412V46H398V42H403V33H398V30H402Z"/>
+  </g>
+</svg>
