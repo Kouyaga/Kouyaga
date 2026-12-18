@@ -2,7 +2,7 @@
 
 <img src="./assets/lua.png" align="right" width="42%" alt="Lua, a white kitten at a laptop by a moonlit window">
 
-<p><img src="./assets/hello.svg" alt="hi, i'm leo ♡" width="138"></p>
+<p><img src="./assets/hello.svg" alt="hi, i'm leo" width="108"> <img src="./assets/gamepad.svg" width="24" alt=""></p>
 <p><strong>$ about me</strong><br>
 senior C# &amp; .NET developer</p>
 <p>i’ve worked with AWS and did my postgrad in .NET and cloud computing, with a focus on Azure and AWS.</p>
